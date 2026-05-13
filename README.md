@@ -2,7 +2,6 @@
 *Cognitive Psychologist · Psychotrauma Specialist (EMDR) · Specialization in Artificial Intelligence @UBA*
 
 [![X](https://img.shields.io/badge/X-%40IAcriolla-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/IAcriolla)
-[![Website](https://img.shields.io/badge/Web-iacriolla.ar-6e40c9?style=flat&logo=firefox&logoColor=white)](https://iacriolla.ar)
 [![GitHub](https://img.shields.io/badge/GitHub-IAcriolla-181717?style=flat&logo=github)](https://github.com/IAcriolla)
 
 ## About Me 📌 
