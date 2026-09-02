@@ -8,15 +8,10 @@
 
 > I love human chaos, artificial intelligence and complex problems.
 
-- Finishing my **AI Specialization @ UBA** (thesis in progress)
-- Psychotrauma specialist (EMDR), researching Trauma, Stress and Anxiety.
+- Cognitive psychologist with an **AI Specialization @ UBA**
+- Psychotrauma specialist (EMDR), researching Stress & Trauma.
 - Active in OSS, Local-first AI & Hermes community
 - Building from Argentina
-
-## Current Focus 🧐
-
-*   **IA Thesis**: Finishing my **Specialization in Artificial Intelligence @ UBA**.
-*   **IAcriolla**: Developing tools for local AI testing and agent optimization.
 
 ## Open Source & Contributions ✨
 
