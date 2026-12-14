@@ -15,7 +15,7 @@
 - Active in OSS, Local-first AI & Hermes community
 - Building from Argentina
 
-## Featured Project: KuriOS
+## Featured Project: KuriOS 👀
 
 > **The Operating System for Curiosity.** *Stop hoarding readings. Start finishing them.*
 
@@ -30,6 +30,23 @@
 - Segmented bilingual TTS (`sherpa-onnx` + `.m4b` export) and local `Faster-Whisper` Push-to-Talk STT.
 - `W3C Web Annotation` anchors that survive zoom, reflow, and new editions, plus deterministic citation verification.
 - Tested end-to-end with `Playwright` (Chromium & WebKit), `Hypothesis` property-based tests, and `WCAG 2.2 AA` audits.
+---
+##Featured Project: MutantQA 🧬
+
+**Test the tests. Would your test suite catch a bug if someone changed a single operator?**
+
+**MutantQA** is an open-source (Apache-2.0), mutation-driven quality assurance toolkit for AI coding agents. Built around five reusable skills, it orchestrates an eight-stage evaluation workflow to uncover hidden defects, assess test effectiveness, verify resilience, and measure resource efficiency. Compatible with Codex, Claude Code, Antigravity, and Oh My Pi (OMP), with reproducible evidence and automated GO / NO-GO / BLOCKED verdicts.
+- Quickstart & Documentation: Getting Started
+- Runnable examples (zero external dependencies): Explore the five skills
+- Source code: lilidl-nft/MutantQA
+
+**Under the hood:**
+- Mutation analysis with kill matrices, dynamic mutant subsumption, compiler-based equivalence screening, and diversity-based selection using max-min Jaccard distance.
+- Property-based testing with seeded input generation, invariant verification, boundary exploration, and counterexample shrinking.
+- Fault injection for controlled failure simulation, recovery validation, idempotency checks, and state integrity.
+- Resource profiling with median and p95 latency, CPU consumption, peak memory, and retained allocation tracking.
+- Automated Quality Gate with eight sequential evaluation stages, SHA-256 evidence integrity, resumable execution, and structured JSON and Markdown reports.
+- Built with the Python 3.11+ standard library and continuously tested through GitHub Actions across Windows and Linux.
 
 ---
 ## 📬 Connect with me
