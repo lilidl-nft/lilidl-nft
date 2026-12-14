@@ -33,20 +33,25 @@
 ---
 ## Featured Project: MutantQA 🧬
 
-> **Test the tests. Would your test suite catch a bug if someone changed a single operator?**
+> **Code coverage tells you which lines ran. Mutation testing tells you whether your assertions would notice if those lines were wrong.**
 
-**MutantQA** is an open-source (Apache-2.0), mutation-driven quality assurance toolkit for AI coding agents. Built around five reusable skills, it orchestrates an eight-stage evaluation workflow to uncover hidden defects, assess test effectiveness, verify resilience, and measure resource efficiency. Compatible with Codex, Claude Code, Antigravity, and Oh My Pi (OMP), with reproducible evidence and automated GO / NO-GO / BLOCKED verdicts.
-- Quickstart & Documentation: Getting Started
-- Runnable examples (zero external dependencies): Explore the five skills
+**MutantQA** is an open-source (Apache-2.0) toolkit of seven agent skills for search-based mutation testing. It breeds one-token defects into your Python code, runs your suite against each mutant in isolation, and when a mutant survives, it hunts for the input that kills it with **simulated annealing** or a **genetic algorithm**. Every killing input becomes a regression test you can keep. Works with Codex, Claude Code, Antigravity and Oh My Pi (omp), with reproducible evidence and GO / NO-GO / BLOCKED verdicts.
+
+In the bundled demo, two hand-written tests kill 8 of 13 mutants. With the same budget, random sampling kills none of the 5 survivors and annealing kills all 5, rediscovering the exact boundaries on its own.
+
+- Quick start for Windows, WSL, macOS and Linux: [Getting started](https://github.com/lilidl-nft/MutantQA#quick-start)
+- Agent walkthroughs, reproducible end to end: [Agent workflows](https://github.com/lilidl-nft/MutantQA/blob/main/docs/agent-workflows.md)
 - Source code: [lilidl-nft/MutantQA](https://github.com/lilidl-nft/MutantQA)
 
 **Under the hood:**
-- Mutation analysis with kill matrices, dynamic mutant subsumption, compiler-based equivalence screening, and diversity-based selection using max-min Jaccard distance.
-- Property-based testing with seeded input generation, invariant verification, boundary exploration, and counterexample shrinking.
-- Fault injection for controlled failure simulation, recovery validation, idempotency checks, and state integrity.
-- Resource profiling with median and p95 latency, CPU consumption, peak memory, and retained allocation tracking.
-- Automated Quality Gate with eight sequential evaluation stages, SHA-256 evidence integrity, resumable execution, and structured JSON and Markdown reports.
-- Built with the Python 3.11+ standard library and continuously tested through GitHub Actions across Windows and Linux.
+- `create-mutants`: AST-based mutant generation (relational, arithmetic, constant and negated-condition operators) and a mutant schema that switches any mutant on at run time.
+- `kill-mutants`: per-mutant isolated runs with timeouts, then annealing or genetic search guided by a reach, infect and propagate fitness function. Reports diagnoses, proven equivalent mutants and **possible dead code**, such as a clamp that can never clamp or a condition that can never be true.
+- `shrink-suite`: genetic test-suite minimization that keeps every killed mutant killed.
+- `break-invariants`: property-based testing with annealing toward documented boundaries and counterexample shrinking.
+- `inject-faults`: controlled failure simulation, recovery validation, idempotency checks and state integrity.
+- `measure-cost`: median and p95 latency, CPU time, peak memory and retained allocations.
+- `gate-release`: eight sequential review stages with SHA-256 evidence integrity, resumable execution and JSON and Markdown reports.
+- Pure Python 3.11+ standard library, tested in GitHub Actions on Windows, macOS and Linux.
 
 ---
 ## 📬 Connect with me
