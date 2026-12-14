@@ -31,7 +31,7 @@
 - `W3C Web Annotation` anchors that survive zoom, reflow, and new editions, plus deterministic citation verification.
 - Tested end-to-end with `Playwright` (Chromium & WebKit), `Hypothesis` property-based tests, and `WCAG 2.2 AA` audits.
 ---
-##Featured Project: MutantQA 🧬
+## Featured Project: MutantQA 🧬
 
 **Test the tests. Would your test suite catch a bug if someone changed a single operator?**
 
